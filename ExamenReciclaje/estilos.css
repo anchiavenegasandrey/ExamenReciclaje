@@ -1,0 +1,79 @@
+﻿body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4fdf7;
+    color: #333;
+}
+
+.hero {
+    background: linear-gradient(135deg, #2e7d32, #66bb6a);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+    .hero h1 {
+        margin: 0;
+        font-size: 34px;
+    }
+
+    .hero p {
+        font-size: 18px;
+        margin-top: 10px;
+    }
+
+.container {
+    width: 80%;
+    margin: 30px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+    color: #2e7d32;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+    ul li {
+        margin-bottom: 8px;
+    }
+
+/* Formulario */
+.formulario input,
+.formulario button,
+.formulario .aspNetCheckBox {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.formulario h4 {
+    margin-top: 20px;
+}
+
+.formulario input[type="checkbox"] {
+    width: auto;
+    margin-right: 5px;
+}
+
+.resultado {
+    margin-top: 15px;
+    font-weight: bold;
+    color: #2e7d32;
+}
+
+/* final de la pagina */
+footer {
+    background-color: #2e7d32;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
